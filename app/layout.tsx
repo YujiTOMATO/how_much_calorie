@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "消費カロリー → 白ご飯換算",
+  title: "カロリー換算 | ごはんでも走りでも",
   description:
-    "ランニングなどの消費カロリーを、白ご飯・ビール・ケーキ・ラーメンなどの基準量に換算します。",
+    "消費カロリーを食べ物に、摂取カロリーをランニングに。毎日ちょっと楽しく把握できるアプリ。",
 };
 
 export default function RootLayout({
@@ -28,7 +28,9 @@ export default function RootLayout({
       lang="ja"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#f4f4f5]">{children}</body>
+      <body className="min-h-full flex flex-col bg-gradient-to-b from-[#ecfdf5] via-[#fff7ed] to-[#fff1e6] text-stone-800">
+        {children}
+      </body>
     </html>
   );
 }
